@@ -1,0 +1,229 @@
+{
+  "heading": "Subtraction word problems",
+  "topics": [
+    {
+      "heading": "Subtraction word problems",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Zara collected 2,860 stickers, gave 1,345 to her cousin, and bought 600 more the next day.<br>How many stickers did she give away?",
+    "options": [
+      { "text": "1,515" },
+      { "text": "4,205" },
+      { "text": "600" },
+      { "text": "1,345" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "A zoo had 8,120 visitors on Saturday, 6,730 on Sunday, and 4,080 on Monday.<br>How many more visitors came on Saturday than on Monday?",
+    "options": [
+      { "text": "4,000" },
+      { "text": "3,000" },
+      { "text": "4,040" },
+      { "text": "2,500" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "A library had 6,200 books. After donating some, it now has 4,900 books left.<br>How many books were donated?",
+    "options": [
+      { "text": "1,300" },
+      { "text": "4,900" },
+      { "text": "6,200" },
+      { "text": "1,100" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "A shop had 4,400 pencils. After selling some, 2,800 are left. The shopkeeper also bought 300 erasers.<br>How many pencils were sold?",
+    "options": [
+      { "text": "1,600" },
+      { "text": "2,800" },
+      { "text": "4,700" },
+      { "text": "300" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Priya had 1,200 candies. She gave some to her friends and now has 500 left. She also received 3 books.<br>How many candies did she give away?",
+    "options": [
+      { "text": "700" },
+      { "text": "3" },
+      { "text": "1,200" },
+      { "text": "500" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "A farmer had 3,200 apples, 2,000 oranges, and 2,900 pears. After selling apples, 1,050 remain. He also has 8 baskets.<br>How many apples were sold?",
+    "options": [
+      { "text": "1,050" },
+      { "text": "2,150" },
+      { "text": "2,250" },
+      { "text": "3,250" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "A school had 5,200 notebooks and 2,800 books. After distribution, 4,000 notebooks remain.<br>How many notebooks were distributed?",
+    "options": [
+      { "text": "1,200" },
+      { "text": "4,000" },
+      { "text": "3,000" },
+      { "text": "2,400" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Ravi had 2,400 marbles. He now has 1,600 after losing some. His sister had 300 marbles.<br>How many marbles did Ravi lose?",
+    "options": [
+      { "text": "700" },
+      { "text": "800" },
+      { "text": "900" },
+      { "text": "1,000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "There are 6 employees in the toy store and 3,200 toys. After sales, 2,000 toys remain.<br>How many toys were sold?",
+    "options": [
+      { "text": "1,000" },
+      { "text": "1,000" },
+      { "text": "3,200" },
+      { "text": "1,200" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "A bakery made 2,400 cupcakes in the morning. By evening, only 900 are left. It also made 300 cookies.<br>How many cupcakes were sold?",
+    "options": [
+      { "text": "1,500" },
+      { "text": "900" },
+      { "text": "300" },
+      { "text": "2,400" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "A gardener planted 3,000 flowers. After bad weather, only 2,200 survived. He also planted 40 trees.<br>How many flowers were damaged?",
+    "options": [
+      { "text": "400" },
+      { "text": "600" },
+      { "text": "800" },
+      { "text": "1,000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "A warehouse has 7,000 boxes. After shipping, 5,300 remain. The warehouse is open 5 days a week. How many boxes were shipped?",
+    "options": [
+      { "text": "2,300" },
+      { "text": "5,300" },
+      { "text": "7,000" },
+      { "text": "1,700" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "An artist had 1,000 paint tubes. After a project, 700 remain. She also bought 60 brushes.<br>How many tubes were used?",
+    "options": [
+      { "text": "300" },
+      { "text": "1,000" },
+      { "text": "60" },
+      { "text": "700" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "There were 3,800 chairs in the hall. After the event, 2,900 remain. There were 20 tables.<br>How many chairs were used?",
+    "options": [
+      { "text": "900" },
+      { "text": "800" },
+      { "text": "700" },
+      { "text": "600" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "A baker made 3,200 loaves of bread. After selling some, 2,300 are left. He also made 150 muffins.<br>How many loaves were sold?",
+    "options": [
+      { "text": "900" },
+      { "text": "2,300" },
+      { "text": "3,350" },
+      { "text": "150" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Based on the following table that shows the book collection of a school library, answer the following question.  How many History books are still in the library?<br><img width='45%' src='./assests/images/22.png'>",
+    "options": [
+      { "text": "890" },
+      { "text": "3,050" },
+      { "text": "3,060" },
+      { "text": "1,810" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": " Based on the following table of a toy store inventory, answer the following question. <br>How many puzzles remain in the store?<br><img width='45%' src='./assests/images/23.png'>",
+    "options": [
+      { "text": "2,194" },
+      { "text": "440" },
+      { "text": "1,400" },
+      { "text": "1,360" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Based on the following table of school supplies, Harry says that the number of remaining notebooks is 1,150, and Noah says that the number of remaining erasers is 500.<br>Who is right?<br><img width='45%' src='./assests/images/24.png'>",
+    "options": [
+      { "text": "Harry" },
+      { "text": "Noah" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "Based on the following table of fruit market, Ava says that 775 mangoes are left unsold. Whereas, Olivia says that 750 apples are left unsold.<br>Who is right?<br><img width='45%' src='./assests/images/25.png'>",
+    "options": [
+      { "text": "Ava" },
+      { "text": "Olivia" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Based on the following table, Amelia claims that Ryan has 530 bottles remaining.<br>Is it true or false?<br><img width='45%' src='./assests/images/26.png'>",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  }
+]
+ 
+    }
+  ]
+}
